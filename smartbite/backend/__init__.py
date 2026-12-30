@@ -1,0 +1,1 @@
+"""SmartBite backend package."""

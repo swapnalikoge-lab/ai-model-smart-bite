@@ -1,0 +1,20 @@
+[
+  {"id":1,"name":"Veg Burger","description":"A crisp vegetable patty with fresh lettuce, tomato and sauce.","price":120,"category":"Burger","vegetarian":true,"spicy":false,"available":true,"image":"images/veg-burger.svg"},
+  {"id":2,"name":"Classic Cheeseburger","description":"Juicy grilled patty topped with melted cheese and classic sauces.","price":180,"category":"Burger","vegetarian":false,"spicy":false,"available":true,"image":"images/cheeseburger.svg"},
+  {"id":3,"name":"Spicy Paneer Burger","description":"Paneer patty with crunchy vegetables and a spicy sauce.","price":165,"category":"Burger","vegetarian":true,"spicy":true,"available":true,"image":"images/paneer-burger.svg"},
+  {"id":4,"name":"Margherita Pizza","description":"Classic pizza with tomato sauce and melted mozzarella.","price":249,"category":"Pizza","vegetarian":true,"spicy":false,"available":true,"image":"images/margherita.svg"},
+  {"id":5,"name":"Farmhouse Pizza","description":"Pizza topped with onion, capsicum, tomato and mushrooms.","price":299,"category":"Pizza","vegetarian":true,"spicy":false,"available":true,"image":"images/farmhouse-pizza.svg"},
+  {"id":6,"name":"Paneer Tikka Pizza","description":"Pizza with paneer tikka, onion, capsicum and smoky spices.","price":349,"category":"Pizza","vegetarian":true,"spicy":true,"available":true,"image":"images/paneer-pizza.svg"},
+  {"id":7,"name":"Butter Chicken","description":"Tender chicken in a rich, creamy tomato and butter gravy.","price":320,"category":"Indian Food","vegetarian":false,"spicy":false,"available":true,"image":"images/butter-chicken.svg"},
+  {"id":8,"name":"Paneer Butter Masala","description":"Paneer cubes cooked in a smooth tomato and butter gravy.","price":260,"category":"Indian Food","vegetarian":true,"spicy":false,"available":true,"image":"images/paneer-masala.svg"},
+  {"id":9,"name":"Chicken Biryani","description":"Fragrant basmati rice layered with spiced chicken.","price":280,"category":"Indian Food","vegetarian":false,"spicy":true,"available":true,"image":"images/chicken-biryani.svg"},
+  {"id":10,"name":"Chole Bhature","description":"Spiced chickpeas served with fluffy fried bhature.","price":190,"category":"Indian Food","vegetarian":true,"spicy":true,"available":true,"image":"images/chole-bhature.svg"},
+  {"id":11,"name":"Masala Dosa","description":"Crisp rice crepe filled with spiced potato.","price":150,"category":"Indian Food","vegetarian":true,"spicy":true,"available":true,"image":"images/masala-dosa.svg"},
+  {"id":12,"name":"Fresh Lime Soda","description":"Chilled sparkling lime drink, available sweet or salted.","price":90,"category":"Beverages","vegetarian":true,"spicy":false,"available":true,"image":"images/lime-soda.svg"},
+  {"id":13,"name":"Mango Lassi","description":"Cool and creamy yogurt drink blended with mango.","price":110,"category":"Beverages","vegetarian":true,"spicy":false,"available":true,"image":"images/mango-lassi.svg"},
+  {"id":14,"name":"Chocolate Brownie","description":"Warm chocolate brownie with a soft, fudgy center.","price":140,"category":"Desserts","vegetarian":true,"spicy":false,"available":true,"image":"images/brownie.svg"},
+  {"id":15,"name":"Mango Cheesecake","description":"Creamy cheesecake topped with mango fruit layer.","price":210,"category":"Desserts","vegetarian":true,"spicy":false,"available":true,"image":"images/cheesecake.svg"},
+  {"id":16,"name":"Quinoa Salad Bowl","description":"Quinoa with cucumber, tomato, greens and lemon dressing.","price":230,"category":"Healthy Food","vegetarian":true,"spicy":false,"available":true,"image":"images/quinoa-bowl.svg"},
+  {"id":17,"name":"Grilled Chicken Bowl","description":"Grilled chicken served with brown rice and seasonal vegetables.","price":275,"category":"Healthy Food","vegetarian":false,"spicy":false,"available":true,"image":"images/chicken-bowl.svg"},
+  {"id":18,"name":"Sprout Chaat","description":"Fresh sprouts tossed with tomato, onion and light seasoning.","price":130,"category":"Healthy Food","vegetarian":true,"spicy":true,"available":true,"image":"images/sprout-chaat.svg"}
+]
